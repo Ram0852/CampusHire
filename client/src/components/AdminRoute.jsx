@@ -9,7 +9,7 @@ function AdminRoute() {
     }
 
     if (!isAdmin) {
-        return <Navigate to="/questions" replace />;
+        return <Navigate to="/dashboard" replace />;
     }
 
     return <Outlet />;
