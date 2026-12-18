@@ -1,11 +1,11 @@
 import {useState,useEffect} from "react";
 
 function useDebounce(value,delay=500){
-    const [debounce,setDEbounce] =useState(value);
+    const [debounce,setDebounce] =useState(value);
 
     useEffect(() => {
         const timer=setTimeout(() => {
-            setDEbounce(value);
+            setDebounce(value);
         },delay);
 
         return () => {
